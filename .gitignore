@@ -1,0 +1,100 @@
+# ============================================================
+# Node / React
+# ============================================================
+node_modules/
+build/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+.eggs/
+venv/
+.venv/
+env/
+ENV/
+.Python
+
+# ============================================================
+# Environment & secrets  (NEVER commit these)
+# ============================================================
+.env
+.env.*
+# Keep the env template so developers know what variables to set
+!.env.example
+*.env
+secrets/
+credentials.json
+
+# ============================================================
+# Azure / Cloud credentials
+# ============================================================
+azureauth.json
+*.publishsettings
+ServicePrincipal.json
+
+# ============================================================
+# Docker runtime artefacts
+# ============================================================
+docker-compose.override.yml
+
+# ============================================================
+# Uploaded & generated media (runtime data, not source)
+# ============================================================
+clipshare-backend/uploads/videos/*
+!clipshare-backend/uploads/videos/.gitkeep
+clipshare-backend/local_videos.json
+
+# ============================================================
+# Logs & deployment output
+# ============================================================
+*.log
+deployment.log
+logs/
+
+# ============================================================
+# OS artefacts
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# IDEs & editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ============================================================
+# Testing & coverage
+# ============================================================
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.nyc_output/
+
+# ============================================================
+# Misc
+# ============================================================
+*.bak
+*.tmp
